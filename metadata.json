@@ -1,0 +1,6 @@
+{
+  "name": "Potato HR",
+  "description": "We don't judge people. Just their bullet points. Upload your resume, pick a judgmental Potato personality, and get a genuinely useful AI resume roast.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

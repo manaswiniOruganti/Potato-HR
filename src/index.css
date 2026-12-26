@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #F8F5EE;
+  --color-lavender: #EEE7F4;
+  --color-plum: #7452A8;
+  --color-plum-dark: #4C356F;
+  --color-ink: #29251F;
+  --color-muted: #827B70;
+  --color-orange: #EF8C43;
+  --color-yellow: #F2C56D;
+  --color-green: #507C5D;
+  --color-paper: #FFFDF9;
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #F8F5EE;
+    color: #29251F;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #F8F5EE;
+    color: #29251F;
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  button, a, input, textarea, select {
+    outline-color: #7452A8;
+  }
+
+  :focus-visible {
+    outline: 2px solid #7452A8;
+    outline-offset: 2px;
+  }
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.editorial-shadow {
+  box-shadow: 0 10px 30px -18px rgba(41, 37, 31, 0.22);
+}
+
+.editorial-shadow-hover {
+  box-shadow: 0 16px 36px -18px rgba(76, 53, 111, 0.28);
+}
+
+.potato-blend {
+  mix-blend-mode: multiply;
+}
+
+/* Subtle paper grain background texture using CSS radial stippling */
+.paper-surface {
+  background-color: #F8F5EE;
+  background-image: radial-gradient(rgba(76, 53, 111, 0.035) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  body {
+    background: #FFFDF9 !important;
+    color: #29251F !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-break-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
